@@ -6,6 +6,7 @@ My Nix Config
 
 | Hostname          | Year | System                     | CPU           | Graphics     | Memory | Role                  | Desktop |
 | ----------------- | ---- | -------------------------- | ------------- | ------------ | ------ | --------------------- | ------- |
+| Apollo | 2016 | Raspberry Pi 3 | ARM Cortex-A53 | VideoCore IV | 1 GB | Tailscale Exit/Subnet Router | Headless |
 | Blade | 2019 | Razer Blade 15 | i7-8750H | RTX 2070 | 16 GB | Gaming Laptop | Gnome |
 | Hermes | 2018 | Raspberry Pi 4 Model B| ARM Cortex-A72 | VideoCore VI | 4 GB | Tailscale Exit Node | Headless |
 | iNix | 2014 | iMac | i5-4570 | GT 755M | 8 GB | Desktop | Cinnamon |
