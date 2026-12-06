@@ -302,7 +302,7 @@
                     botTokenSecret = lib.mkOption {
                       type = lib.types.str;
                       default = "";
-                      description = "Sops secret key for the Discord bot token (in secrets.yaml)";
+                      description = "Sops secret key for the Discord bot token (in the host-specific sops file)";
                       example = "hermes/discord-token";
                     };
                     allowedUsers = lib.mkOption {

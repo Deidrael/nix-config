@@ -8,6 +8,7 @@
 let
   cfg = config.hostSpec.hermes;
   system = pkgs.stdenv.hostPlatform.system;
+  sopsFolder = builtins.toString inputs.nix-secrets;
   # "minimal" keeps the closure small on ARM (no ctranslate2/onnxruntime extras);
   # "messaging" adds chat SDKs (discord.py, telegram, slack);
   # "full" enables all optional integrations from the upstream flake
@@ -229,7 +230,9 @@ in
     ];
 
     sops = lib.mkIf cfg.discord.enable {
-      secrets.${cfg.discord.botTokenSecret} = { };
+      secrets.${cfg.discord.botTokenSecret} = {
+        sopsFile = "${sopsFolder}/sops/${config.hostSpec.hostName}.yaml";
+      };
       # Wrap the bare SOPS token with the DISCORD_BOT_TOKEN= prefix for .env parsing
       templates."discord-token.env" = {
         content = "DISCORD_BOT_TOKEN=${config.sops.placeholder.${cfg.discord.botTokenSecret}}";
