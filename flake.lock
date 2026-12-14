@@ -555,10 +555,10 @@
     },
     "nix-secrets": {
       "locked": {
-        "lastModified": 1796553128,
-        "narHash": "sha256-+wq+dKIWqiPRfSZ/Fvxp+phYhsIaqpSM3KFet91211Y=",
+        "lastModified": 1797154141,
+        "narHash": "sha256-n2iNnPRIa8BRXQTOCGxrWAYi7RfncNcI4fssOoooSf4=",
         "ref": "main",
-        "rev": "c1eb739bee15d86f25bc2664b13d7943f16203c9",
+        "rev": "1cb4c4b97a1d5a7aac93934fb107114a9cbfee4a",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/Deidrael/nix-secrets.git"

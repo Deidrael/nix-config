@@ -28,31 +28,31 @@
 
   fileSystems = {
     "/" = {
-      device = "/dev/disk/by-uuid/2c493fd5-f135-44af-84d1-9de9af12e9aa";
+      device = "/dev/disk/by-label/NIXROOT";
       fsType = "btrfs";
       options = [ "subvol=root" ];
     };
 
     "/nix" = {
-      device = "/dev/disk/by-uuid/2c493fd5-f135-44af-84d1-9de9af12e9aa";
+      device = "/dev/disk/by-label/NIXROOT";
       fsType = "btrfs";
       options = [ "subvol=nix" ];
     };
 
     "/home" = {
-      device = "/dev/disk/by-uuid/2c493fd5-f135-44af-84d1-9de9af12e9aa";
+      device = "/dev/disk/by-label/NIXROOT";
       fsType = "btrfs";
       options = [ "subvol=home" ];
     };
 
     "/swap" = {
-      device = "/dev/disk/by-uuid/2c493fd5-f135-44af-84d1-9de9af12e9aa";
+      device = "/dev/disk/by-label/NIXROOT";
       fsType = "btrfs";
       options = [ "subvol=swap" ];
     };
 
     "/boot" = {
-      device = "/dev/disk/by-uuid/ED82-CAED";
+      device = "/dev/disk/by-label/NIXBOOT";
       fsType = "vfat";
       options = [
         "fmask=0022"

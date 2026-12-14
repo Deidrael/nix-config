@@ -76,7 +76,12 @@
   hardware.nvidia.primeBatterySaverSpecialisation = true;
 
   # Swap on BTRFS subvolume
-  swapDevices = [ { device = "/swap/swapfile"; } ];
+  swapDevices = [
+    {
+      device = "/swap/swapfile";
+      size = 8 * 1024; # 8GB
+    }
+  ];
 
   # Warframe companion overlay app
   programs.cephalon-kronos.enable = true;
